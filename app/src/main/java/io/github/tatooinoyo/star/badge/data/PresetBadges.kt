@@ -121,6 +121,9 @@ object PresetBadges {
         "SKY-PN-ST-PRO-BC" to TitleAndRemark(R.string.preset_badge_birthday_cake, R.string.preset_badge_cd_15s_dur_10min),
         "SKY-PN-ST-PRO-CA" to TitleAndRemark(R.string.preset_badge_cannon, R.string.preset_badge_cd_15s_dur_10min),
         "SKY-PN-ST-SPL-RS" to TitleAndRemark(R.string.preset_badge_rainbow_spell, R.string.preset_badge_cd_15min_dur_30min),
+        "SKY-PN-ST-HOL-SP" to TitleAndRemark(R.string.preset_badge_swing_special_edition_1, R.string.preset_badge_cd_9s_dur_10min),
+        "SKY-PN-ST-ANC-HFS" to TitleAndRemark(R.string.preset_badge_elder_forest_special_edition_1, R.string.preset_badge_cd_9s_dur_20min),
+        "SKY-PL-ST-HOL-SF" to TitleAndRemark(R.string.preset_badge_winter_feast_scarf_doll, R.string.preset_badge_cd_15min_dur_30min),
     )
 
     fun getTitle(context: Context, key: String): String {

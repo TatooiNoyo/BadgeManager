@@ -333,6 +333,9 @@
     <string name="preset_badge_birthday_cake">Birthday Cake Pin</string>
     <string name="preset_badge_cannon">Cannon Pin</string>
     <string name="preset_badge_rainbow_spell">Rainbow Spell Pin</string>
+    <string name="preset_badge_swing_special_edition_1">Swing Pin - Special Edition Ⅰ</string>
+    <string name="preset_badge_elder_forest_special_edition_1">Elder of the Forest Pin - Special Edition Ⅰ</string>
+    <string name="preset_badge_winter_feast_scarf_doll">Winter Feast Scarf Stuffed Doll</string>
 
     <!-- Preset Badges Remarks -->
     <string name="preset_badge_cd_15s_dur_5min">15s CD, 5min Dur</string>
@@ -354,6 +357,7 @@
     <string name="preset_badge_cd_60min_dur_60min">60min CD, 60min Dur</string>
     <string name="preset_badge_cd_15min_dur_5min">15min CD, 5min Dur</string>
     <string name="preset_badge_cd_9s_dur_20min">9s CD, 20min Dur</string>
+    <string name="preset_badge_cd_9s_dur_10min">9s CD, 10min Dur</string>
     <string name="preset_badge_cd_15min_dur_60min">15min CD, 60min Dur</string>
     <string name="preset_badge_cd_15s_dur_20min">15s CD, 20min Dur</string>
     <string name="preset_badge_cd_15s_dur_10min">15s CD, 10min Dur</string>

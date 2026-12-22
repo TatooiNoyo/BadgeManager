@@ -333,6 +333,9 @@
     <string name="preset_badge_birthday_cake">バースデーケーキのピンバッジ</string>
     <string name="preset_badge_cannon">大砲のピンバッジ</string>
     <string name="preset_badge_rainbow_spell">虹の魔法ピンバッジ</string>
+    <string name="preset_badge_swing_special_edition_1">ブランコのピンバッジ（特別版 Ⅰ）</string>
+    <string name="preset_badge_elder_forest_special_edition_1">雨林の大精霊ピンバッジ（特別版 Ⅰ）</string>
+    <string name="preset_badge_winter_feast_scarf_doll">聖なる冬のスカーフぬいぐるみ</string>
     <string name="preset_badge_cd_15s_dur_5min">クールダウン15秒、効果時間5分</string>
     <string name="preset_badge_cd_30min_dur_30min">クールダウン30分、効果時間30分</string>
     <string name="preset_badge_cd_30min_dur_10min">クールダウン30分、効果時間10分</string>
@@ -352,6 +355,7 @@
     <string name="preset_badge_cd_60min_dur_60min">クールダウン60分、効果時間60分</string>
     <string name="preset_badge_cd_15min_dur_5min">クールダウン15分、効果時間5分</string>
     <string name="preset_badge_cd_9s_dur_20min">クールダウン9秒、効果時間20分</string>
+    <string name="preset_badge_cd_9s_dur_10min">クールダウン9秒、効果時間10分</string>
     <string name="preset_badge_cd_15min_dur_60min">クールダウン15分、効果時間60分</string>
     <string name="preset_badge_cd_15s_dur_20min">クールダウン15秒、効果時間20分</string>
     <string name="preset_badge_cd_15s_dur_10min">クールダウン15秒、効果時間10分</string>
